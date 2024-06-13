@@ -10,7 +10,4 @@ This wiki contains all necessary documentation related to the processes, respons
 5. [Issue Escalation](Issue-Escalation)
 6. [Retro Action Items](Retro-Action-Items)
 
-## Acceptance Criteria
-* Documenting processes and procedures of the Names Development Team
-* Properly addressing each category in the documentation
 
