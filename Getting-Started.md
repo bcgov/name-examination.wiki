@@ -1,6 +1,6 @@
 # Getting Started with Names Development
 
-## Code Access
+## [Code Access](Code Access)
 Instructions on how to access the code repository.
 
 ## Repo Membership
